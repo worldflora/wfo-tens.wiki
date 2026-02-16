@@ -148,7 +148,6 @@ Laurales | Atherospermataceae | 20 |  
 Laurales | Calycanthaceae | 11 |  
 Laurales | Gomortegaceae | 1 |  
 Laurales | Hernandiaceae | 74 |  
-Laurales | Monimiaceae | 273 |  
 Laurales | Siparunaceae | 59 |  
 Liliales | Alstroemeriaceae | 261 |  
 Liliales | Campynemataceae | 4 |  
