@@ -1,8 +1,8 @@
 | Order | Family name | Species | Note |
 | ---| ---| ---| --- |
 | Alismatales | Araceae | 4,460 |  
-| Apiales | Apiaceae | 3,931 |  
-| Apiales | Araliaceae | 1,727 |  
+| Apiales | Apiaceae | 3,931 |  TEN in development
+| Apiales | Araliaceae | 1,727 |  TEN in development
 | Asparagales | Amaryllidaceae | 2,350 |  
 | Asparagales | Asparagaceae | 3,170 | Existing partial TEN: subfam. Scilloideae
 | Asparagales | Asphodelaceae | 1,292 | Existing partial TEN: subfam. Alooideae
@@ -33,13 +33,13 @@
 | Malpighiales | Ochnaceae | 631 | Existing partial TEN Ochnaceae subfam. Quiinoideae. Full Family TEN in development.
 | Malpighiales | Passifloraceae | 1020 |  
 | Malpighiales | Phyllanthaceae | 2,083 |  
-| Malpighiales | Violaceae | 1,154 |  
+| Malpighiales | Violaceae | 1,154 |  Ten in development
 | Malvales | Thymelaeaceae | 946 |  
 | Myrtales | Lythraceae | 691 |  
 | Myrtales | Onagraceae | 807 |  
 | Oxalidales | Elaeocarpaceae | 668 |  
 | Oxalidales | Oxalidaceae | 660 |  
-| Pandanales | Pandanaceae | 983 |  
+| Pandanales | Pandanaceae | 983 |  Ten in development
 | Piperales | Aristolochiaceae | 733 | Existing Partial TEN: subfam. Hydnoroideae (Hydnoraceae)
 | Piperales | Piperaceae | 3,563 |  
 | Poales | Bromeliaceae | 3,740 |  
