@@ -4,10 +4,9 @@
 | Apiales | Apiaceae | 3,931 |  
 | Apiales | Araliaceae | 1,727 |  
 | Asparagales | Amaryllidaceae | 2,350 |  
-| Asparagales | Asparagaceae | 3,170 | Existing partial TEN:
+| Asparagales | Asparagaceae | 3,170 | Existing partial TEN: subfam. Scilloideae
 | Asparagales | Asphodelaceae | 1,292 | Existing partial TEN: subfam. Alooideae
 | Asparagales | Iridaceae | 2,547 |  
-| Asparagales | Orchidaceae | 31,495 | TEN in developement.
 | Asterales | Campanulaceae | 2,478 |  
 | Celastrales | Celastraceae | 1,376 |  
 | Cucurbitales | Cucurbitaceae | 1,060 |  
@@ -18,7 +17,6 @@
 | Fabales | Polygalaceae | 1,333 |  
 | Gentianales | Gentianaceae | 1,913 |  
 | Gentianales | Loganiaceae | 513 |  
-| Gentianales | Rubiaceae | 14,177 |  
 | Geraniales | Geraniaceae | 823 |  
 | Lamiales | Bignoniaceae | 928 | TEN in development
 | Lamiales | Lamiaceae | 8,094 |  
@@ -30,7 +28,6 @@
 | Laurales | Lauraceae | 3,384 |  
 | Liliales | Liliaceae | 738 |  
 | Magnoliales | Myristicaceae | 531 |  
-| Malpighiales | Chrysobalanaceae | 549 | TEN in Development
 | Malpighiales | Clusiaceae | 885 |  
 | Malpighiales | Euphorbiaceae | 6,631 |  
 | Malpighiales | Ochnaceae | 631 | Existing partial TEN Ochnaceae subfam. Quiinoideae. Full Family TEN in development.
@@ -43,7 +40,7 @@
 | Oxalidales | Elaeocarpaceae | 668 |  
 | Oxalidales | Oxalidaceae | 660 |  
 | Pandanales | Pandanaceae | 983 |  
-| Piperales | Aristolochiaceae | 733 |  
+| Piperales | Aristolochiaceae | 733 | Existing Partial TEN: subfam. Hydnoroideae (Hydnoraceae)
 | Piperales | Piperaceae | 3,563 |  
 | Poales | Bromeliaceae | 3,740 |  
 | Poales | Eriocaulaceae | 1,228 |  
@@ -62,7 +59,7 @@
 | Sapindales | Anacardiaceae | 967 |  
 | Sapindales | Burseraceae | 750 |  
 | Sapindales | Rutaceae | 2,195 |  
-| Sapindales | Sapindaceae | 2,014 | Existing partial TEN Sapindaceae subfam Hippocastanoideae
+| Sapindales | Sapindaceae | 2,014 | Existing partial TEN subfam. Hippocastanoideae
 | Saxifragales | Crassulaceae | 1,702 |  
 | Saxifragales | Saxifragaceae | 890 |  
-| Zingiberales | Marantaceae | 591 |
+| Zingiberales | Marantaceae | 591 | Possibly becoming part of Order level TEN
