@@ -193,18 +193,11 @@ Metteniusales | Metteniusaceae | 27 |  
 Myrtales | Alzateaceae | 1 |  
 Myrtales | Crypteroniaceae | 12 |  
 Myrtales | Penaeaceae | 38 |  
-Myrtales | Vochysiaceae | 241 |  
 Nymphaeales | Hydatellaceae | 12 |  
 Nymphaeales | Nymphaeaceae | 92 |  
-Oxalidales | Brunelliaceae | 55 |  
-Oxalidales | Cephalotaceae | 1 |  
-Oxalidales | Connaraceae | 242 |  
-Oxalidales | Cunoniaceae | 337 | TEN in development
-Oxalidales | Huaceae | 5 |  
 Pandanales | Cyclanthaceae | 231 |  
 Pandanales | Stemonaceae | 36 |  
 Pandanales | Triuridaceae | 59 |  
-Pandanales | Velloziaceae | 310 |  
 Paracryphiales | Paracryphiaceae | 38 |  
 Petrosaviales | Petrosaviaceae | 4 |  
 Piperales | Saururaceae | 7 |  
@@ -255,7 +248,3 @@ Zingiberales | Heliconiaceae | 206 |  
 Zingiberales | Strelitziaceae | 12 |  
 Zygophyllales | Krameriaceae | 19 |  
 Zygophyllales | Zygophyllaceae | 293
-
-<!--EndFragment-->
-</body>
-</html>
