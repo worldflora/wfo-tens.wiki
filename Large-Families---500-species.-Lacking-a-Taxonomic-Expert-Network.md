@@ -1,4 +1,5 @@
-| Order | Family name | Species | Note
+| Order | Family name | Species | Note |
+| ---| ---| ---| --- |
 | Alismatales | Araceae | 4,460 |  
 | Apiales | Apiaceae | 3,931 |  
 | Apiales | Araliaceae | 1,727 |  
