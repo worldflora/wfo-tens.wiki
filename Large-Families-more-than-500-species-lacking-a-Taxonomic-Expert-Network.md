@@ -39,8 +39,6 @@ The families lack or only have partial taxonomic oversight in the World Flora On
 | Malvales | Thymelaeaceae | 946 |  
 | Myrtales | Lythraceae | 691 |  
 | Myrtales | Onagraceae | 807 |  
-| Oxalidales | Elaeocarpaceae | 668 |  
-| Oxalidales | Oxalidaceae | 660 |  
 | Pandanales | Pandanaceae | 983 |  Ten in development
 | Piperales | Aristolochiaceae | 733 | Existing Partial TEN: subfam. Hydnoroideae (Hydnoraceae)
 | Piperales | Piperaceae | 3,563 |  
