@@ -1,5 +1,3 @@
-# WFO Suggested Curatorial workflows
-
 ## Name is in Rhakhis
 
 **Must**
