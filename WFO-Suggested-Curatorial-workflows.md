@@ -30,6 +30,7 @@
 * add a Taxonomic Source
 * flag a Taxon Status if needed
 * add a basionym in Homotypic names if needed
+
 **Can**
 * when adding the Author String, Validate the abbreviations with Wikidata. Standard abbreviations are given for linked people.
 leave a dated comment to explain what you have done in the grey box Comment
