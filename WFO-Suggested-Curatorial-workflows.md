@@ -15,7 +15,8 @@
 * check the classification placement and update if needed
 * check Taxonomic Sources, if this is to POWO then delete the record and add the source(s) you are using. Note: although this section allows more than entry, this is in case there are websites (e.g. TEN website) as well as a published source to refer to. If there is already a published source and you are updating this with a newer publication, transfer the older reference to the ‘Other Treatments’ section [hopefully there will be a mechanism to help do this, but for now its manual cut and paste]
 * Leave a comment in the Taxonomic Sources Comment field if necessary.
-* check the Taxon Status and update if needed
+* check the Taxon Status and update if needed  
+
 **Can**
 *  when checking Author String also check Nomenclatural Reference to see if the people in the string are listed, if not then clicking Validate brings them in from Wikidata. Standard abbreviations are given for linked people.
 *  leave a dated comment to explain any major changes in the grey box Comment, add this above any text already in that field.
@@ -29,7 +30,8 @@
 * add the classification placement
 * add a Taxonomic Source
 * flag a Taxon Status if needed
-* add a basionym in Homotypic names if needed
+* add a basionym in Homotypic names if needed  
+
 **Can**
 * when adding the Author String, Validate the abbreviations with Wikidata. Standard abbreviations are given for linked people.
 leave a dated comment to explain what you have done in the grey box Comment
