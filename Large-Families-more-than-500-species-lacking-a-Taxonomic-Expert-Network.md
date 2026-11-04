@@ -15,7 +15,7 @@ The families lack or only have partial taxonomic oversight in the World Flora On
 | Dilleniales | Dilleniaceae | 551 |  
 | Ericales | Balsaminaceae | 1,135 |  
 | Ericales | Pentaphylacaceae | 538 |  
-| Ericales | Primulaceae | 3,395 |  
+| Ericales | Primulaceae | 3,395 |  Partial TEN. subfam. Primuloidae
 | Fabales | Polygalaceae | 1,333 |  
 | Gentianales | Gentianaceae | 1,913 |  
 | Gentianales | Loganiaceae | 513 |  
@@ -31,9 +31,7 @@ The families lack or only have partial taxonomic oversight in the World Flora On
 | Liliales | Liliaceae | 738 |  
 | Magnoliales | Myristicaceae | 531 |  
 | Malpighiales | Clusiaceae | 885 |  
-| Malpighiales | Euphorbiaceae | 6,631 |  
 | Malpighiales | Ochnaceae | 631 | Existing partial TEN Ochnaceae subfam. Quiinoideae. Full Family TEN in development.
-| Malpighiales | Passifloraceae | 1020 |  
 | Malpighiales | Phyllanthaceae | 2,083 |  
 | Malpighiales | Violaceae | 1,154 |  Ten in development
 | Malvales | Thymelaeaceae | 946 |  
@@ -42,7 +40,6 @@ The families lack or only have partial taxonomic oversight in the World Flora On
 | Pandanales | Pandanaceae | 983 |  Ten in development
 | Piperales | Aristolochiaceae | 733 | Existing Partial TEN: subfam. Hydnoroideae (Hydnoraceae)
 | Piperales | Piperaceae | 3,563 |  
-| Poales | Bromeliaceae | 3,740 |  
 | Poales | Eriocaulaceae | 1,228 |  
 | Poales | Juncaceae | 524 |  
 | Poales | Restionaceae | 557 |  
