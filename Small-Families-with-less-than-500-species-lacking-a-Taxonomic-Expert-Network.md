@@ -99,7 +99,6 @@ Ericales | Cyrillaceae | 11 |  
 Ericales | Diapensiaceae | 16 |  
 Ericales | Fouquieriaceae | 11 |  
 Ericales | Lecythidaceae | 372 |  
-Ericales | Marcgraviaceae | 139 |  
 Ericales | Mitrastemonaceae | 2 |  
 Ericales | Polemoniaceae | 441 |  
 Ericales | Roridulaceae | 2 |  
